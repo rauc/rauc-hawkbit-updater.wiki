@@ -14,7 +14,7 @@ SRC_URI = " \
     git://github.com/prevas-dk/rauc-hawkbit-updater.git;protocol=https;branch=master \
     file://config.conf \
 "
-SRCREV = "420d370f2779511de1487ff01c3ca2284aec9881"
+SRCREV = "c6ffe5b10fe426404039ee1f1e483f37d41ee88a"
 S = "${WORKDIR}/git"
 
 inherit cmake pkgconfig systemd useradd
